@@ -3,12 +3,12 @@ import { CheckCircle2, FileDown } from "lucide-react";
 import { PageHero } from "@/components/ui/PageHero";
 import { SectionWrapper } from "@/components/ui/SectionWrapper";
 
-/* Fuente: NV-PO-SGC-001 v1 — Política del Sistema de Gestión de la Calidad.
+/* Fuente: NV-PO-SGC-001 v2 — Política del Sistema de Gestión de la Calidad.
    Al publicar una nueva versión: reemplazar el PDF en /public/downloads y actualizar POLICY. */
 const POLICY = {
   codigo: "NV-PO-SGC-001",
-  version: "1",
-  fechaVigencia: "24 de septiembre de 2026",
+  version: "2",
+  fechaVigencia: "2 de diciembre de 2026",
   fechaComunicacion: "29 de septiembre de 2026",
   pdf: "/downloads/politica-calidad-NV-PO-SGC-001.pdf",
 } as const;
@@ -52,16 +52,8 @@ export default function PoliticaCalidadPage() {
 
       <SectionWrapper bg="white">
         <article className="max-w-3xl mx-auto">
-          <p className="text-lg text-text-primary leading-relaxed mb-5">
-            Nova Measurement S.A.S. brinda servicios de comercialización, suministro, instalación y puesta en
-            marcha de instrumentación industrial para medición, automatización y control de procesos,
-            incluyendo la asesoría y el soporte técnico asociados a las soluciones suministradas, con el
-            compromiso de cumplir con las normas de calidad y reglamentos aplicables.
-          </p>
-          <p className="text-text-muted leading-relaxed mb-12">
-            Nuestra empresa se compromete a proporcionar los servicios con los más altos estándares de
-            calidad, asegurando la eficiencia y confianza de nuestros clientes, conforme al Sistema de
-            Gestión de Calidad.
+          <p className="text-lg text-text-primary leading-relaxed mb-12">
+            Nova Measurement S.A.S. brinda soluciones integrales en instrumentación industrial para la medición, automatización y control de procesos, abarcando desde la asesoría técnica y comercialización hasta el suministro, instalación, puesta en marcha y soporte posventa. Nuestro compromiso es asegurar la precisión, eficiencia y confiabilidad en las operaciones de nuestros clientes, cumpliendo estrictamente con los estándares técnicos, los requisitos legales y reglamentarios vigentes, bajo un enfoque permanente de mejora continua en nuestro Sistema de Gestión de Calidad.
           </p>
 
           <h2 className="font-display text-2xl font-bold text-text-primary mb-6">Objetivos de la calidad</h2>
