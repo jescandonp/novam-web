@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero } from "@/components/ui/PageHero";
 import { SectionWrapper, SectionHeader } from "@/components/ui/SectionWrapper";
 import { CTABanner } from "@/components/sections/CTABanner";
@@ -219,6 +220,12 @@ export default function NosotrosPage() {
               </div>
             ))}
           </div>
+          <Link
+            href="/politica-de-calidad"
+            className="inline-flex items-center gap-2 mt-8 text-sm font-medium text-nova-cyan hover:text-white transition-colors"
+          >
+            Leer nuestra Política de Calidad →
+          </Link>
         </div>
       </SectionWrapper>
 

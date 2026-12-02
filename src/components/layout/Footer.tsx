@@ -188,6 +188,9 @@ export function Footer() {
         <div className="mt-14 pt-6 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-white/40 font-sans">
           <p>© {currentYear} Nova Measurement SAS. Todos los derechos reservados.</p>
           <div className="flex items-center gap-6">
+            <Link href="/politica-de-calidad" className="hover:text-white/70 transition-colors">
+              Política de Calidad
+            </Link>
             <Link href="/politica-de-privacidad" className="hover:text-white/70 transition-colors">
               Política de Privacidad
             </Link>
